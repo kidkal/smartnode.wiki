@@ -47,7 +47,7 @@ Select Prometheus, set URL: `http://metrics_prometheus:9090/`, Save & Test
 
 On the left bar, select Create, Import, Upload JSON file
 
-Select the file `https://raw.githubusercontent.com/kidkal/smartnode/metrics/config/grafana/rp-leaderboard.json`
+Enter URL: https://raw.githubusercontent.com/kidkal/smartnode/metrics/config/grafana/rp-leaderboard.json
 
 ![](images/grafana-import-dashboard.png)
 
@@ -59,21 +59,21 @@ Add parameters to `~/.rocketpool/chains/eth1/start-node.sh`
 
 `--metrics --metrics.addr 0.0.0.0 --metrics.port 6060 --pprof.addr 0.0.0.0`
 
-A sample script is available at [config/chains/eth1/start-node.sh](config/chains/eth1/start-node.sh)
+A sample script is available at [config/chains/eth1/start-node.sh](https://raw.githubusercontent.com/kidkal/smartnode/metrics/config/chains/eth1/start-node.sh)
 
 #### Enable metrics for beacon node
 Add parameters to `~/.rocketpool/chains/eth2/start-beacon.sh` lighthouse execution
 
 `--metrics --metrics-address 0.0.0.0 --metrics-port 5053 --http-allow-origin '*'`
 
-A sample script is available at [config/chains/eth2/start-beacon.sh](config/chains/eth2/start-beacon.sh)
+A sample script is available at [config/chains/eth2/start-beacon.sh](https://raw.githubusercontent.com/kidkal/smartnode/metrics/config/chains/eth2/start-beacon.sh)
 
 #### Enable metrics for validator
 Add parameters to `~/.rocketpool/chains/eth2/start-validator.sh` lighthouse execution
 
 `--metrics --metrics-address 0.0.0.0 --metrics-port 5064 --metrics-allow-origin '*'`
 
-A sample script is available at [config/chains/eth2/start-validator.sh](config/chains/eth2/start-validator.sh)
+A sample script is available at [config/chains/eth2/start-validator.sh](https://raw.githubusercontent.com/kidkal/smartnode/metrics/config/chains/eth2/start-validator.sh)
 
 #### Use Prysm as ETH2 client
 Update `~/.rocketpool/metrics/settings.yml`
